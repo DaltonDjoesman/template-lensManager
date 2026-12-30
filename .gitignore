@@ -113,3 +113,7 @@ temp/
 docs/screenshots/gif-frames/
 docs/screenshots/demo-proforma.pdf
 docs/screenshots/pdf-preview.html
+
+# Secrets and generated local files
+id_rsa*
+id_ed25519*
